@@ -23,4 +23,13 @@ export const BOOKS = {
     { format: 'ebook', asin: 'B0HDD1VV7J',
       stores: ['US', 'UK', 'DE', 'FR', 'IT', 'NL', 'JP', 'BR', 'CA', 'MX', 'AU', 'IN'] },
   ],
+  // Éditions DE et IT : ebook Kindle seul (ASIN relevés dans la bibliothèque KDP le 08/12/2026).
+  'sklaven-der-zeit': [
+    { format: 'ebook', asin: 'B0HV19J3LD',
+      stores: ['US', 'UK', 'DE', 'FR', 'ES', 'IT', 'NL', 'JP', 'BR', 'CA', 'MX', 'AU', 'IN'] },
+  ],
+  'schiavi-del-tempo': [
+    { format: 'ebook', asin: 'B0HV1DKY24',
+      stores: ['US', 'UK', 'DE', 'FR', 'ES', 'IT', 'NL', 'JP', 'BR', 'CA', 'MX', 'AU', 'IN'] },
+  ],
 };

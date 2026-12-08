@@ -42,10 +42,8 @@ export const translations = {
     'store.ebook': 'Ebook Kindle',
     'cat.b1.author': 'Roman — disponible · édition brochée',
     'cat.b2.author': "Roman — édition anglaise d'« Esclaves du Temps »",
-    'cat.b3.author': 'Roman — traduction en cours · édition italienne',
-    'cat.b3.status': 'À paraître · In uscita',
+    'cat.b3.author': "Roman — édition italienne d'« Esclaves du Temps »",
     'cat.b4.author': "Roman — édition allemande d'« Esclaves du Temps »",
-    'cat.b4.status': 'À paraître · Erscheint bald',
     'portal.kicker': 'Roman de science-fiction · FR · EN · IT · DE',
     'portal.title': 'Le temps vous appartient-il encore ?',
     'portal.text':
@@ -115,10 +113,8 @@ export const translations = {
     'store.ebook': 'Kindle ebook',
     'cat.b1.author': 'Novel — available · paperback edition',
     'cat.b2.author': 'Novel — English edition of “Esclaves du Temps”',
-    'cat.b3.author': 'Novel — translation in progress · Italian edition',
-    'cat.b3.status': 'Forthcoming · In uscita',
+    'cat.b3.author': 'Novel — Italian edition of “Esclaves du Temps”',
     'cat.b4.author': 'Novel — German edition of “Esclaves du Temps”',
-    'cat.b4.status': 'Forthcoming · Erscheint bald',
     'portal.kicker': 'Science-fiction novel · FR · EN · IT · DE',
     'portal.title': 'Does time still belong to you?',
     'portal.text':
